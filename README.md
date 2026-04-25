@@ -131,22 +131,6 @@ This project currently focuses on North India:
 
 Each state includes only its major crops based on real-world agricultural patterns.
 
-**Installation and Setup**
-
-**Step 1: Clone the Repository**
-
-git clone https://github.com/your-username/Farmer-Price-Prediction.git
-
-cd Farmer-Price-Prediction
-
-**Step 2: Install Dependencies**
-
-pip install -r requirements.txt
-
-**Step 3: Run the Application**
-
-python app.py
-
 **Application Workflow**
 
 1.  Upload the CSV dataset
